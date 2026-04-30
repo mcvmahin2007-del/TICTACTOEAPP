@@ -1,3 +1,5 @@
+package org.example;
+
 public class uc1 {
     public static void main(String[] args) {
         int SIZE = 3;

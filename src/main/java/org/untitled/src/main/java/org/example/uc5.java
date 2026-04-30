@@ -1,3 +1,5 @@
+package org.example;
+
 public class uc5 {
 
     // Validate move method

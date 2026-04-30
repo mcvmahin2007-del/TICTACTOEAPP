@@ -1,3 +1,5 @@
+package org.example;
+
 public class uc9 {
 
     // Method to check winning condition

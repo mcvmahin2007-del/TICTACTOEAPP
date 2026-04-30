@@ -1,3 +1,5 @@
+package org.example;
+
 public class uc4 {
 
     // Utility method to convert slot → row & column

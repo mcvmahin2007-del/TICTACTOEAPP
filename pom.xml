@@ -7,6 +7,10 @@
     <groupId>org.example</groupId>
     <artifactId>TicTacToeApp</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>src/main/java/org/untitled</module>
+    </modules>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>

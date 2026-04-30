@@ -1,3 +1,5 @@
+package org.example;
+
 public class uc6 {
 
     // Method to place move on board
